@@ -17,94 +17,94 @@ Del 10 de octubre al 10 de Diciembre, objetos pertenecientes a personalidades de
 
 ![Grilla de fotografias](/museo-web/imagenes/salas/sala3/grilla1.webp)
 
-Fotografías de algunas de las personalidades del municipio como ... .
+Fotografías de algunas de las personalidades de la Cultura en el municipio como Zoila Mariana Bell Douffort, Dolores Alemán de Céspedes(Lolita) y Ofelia García Capuzano.
 
-## Fotografías de ... , Personalidad de la Cultura en Caimanera.
+## Fotografía de Zoila Mariana Bell Douffort, Personalidad de la Cultura en Caimanera.
 
 ![Fotografia de](/museo-web/imagenes/salas/sala3/grilla1-arriba.webp)
 
-Fotografías de  , Personalidad de la Cultura del municipio de Caimanera...
+Mariana Bell, integrante destacada del movimiento de artístas aficonados.
 
-## Fotografías de ... , Personalidad de la Cultura en Caimanera.
+## Fotografía de Dolores Alemán de Céspedes(Lolita), Personalidad de la Cultura en Caimanera.
 
 ![Fotografia de](/museo-web/imagenes/salas/sala3/grilla1-medio.webp)
 
-Fotografías de  , Personalidad de la Cultura del municipio de Caimanera...
+Dolores Alemán de Céspedes(Lolita), insignia promotora cultural.
 
-## Fotografías de ... , Personalidad de la Cultura en Caimanera.
+## Fotografía de Ofelia García Campuzano, Personalidad de la Cultura en Caimanera.
 
 ![Fotografia de](/museo-web/imagenes/salas/sala3/grilla1-abajo.webp)
 
-Fotografías de  , Personalidad de la Cultura del municipio de Caimanera...
+Ofelia García Campuzano, investigadora histórica y sociocultural
 
 ## Objeto 2: Muestra de objetos pertenecientes personalidades locales.
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina1.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Muestra de objetos pertenecientes a Zoila Mariana Bell Douffort, Dolores Alemán de Céspedes(Lolita) y Ofelia García Capuzano , Personalidades de la Cultura en Caimanera.
 
-## Muestra de objetos pertenecientes personalidades locales.
+## Muestra de objetos pertenecientes Zoila Mariana Bell Douffort.
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina1-izquierda.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Aretes, prendedor y anillos pertenecientes a Zoila Mariana Bell Douffort, Personalidad de la Cultura en Caimanera.
 
-## Muestra de objetos pertenecientes personalidades locales.
+## Muestra de objetos pertenecientes a Ofelia García Campuzano.
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina1-medio.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Carta enviada por el Departamento de Etnología el 4 de febrero de 1988 a ofelia García Campuzano, Personalidad de la Cultura en Caimanera.
 
-## Muestra de objetos pertenecientes personalidades locales.
+## Muestra de objetos pertenecientes a Dolores Alemán de Céspedes.
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina1-derecha.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Medalla otorgada a Dolores Alemán de Céspedes(Lolita), Personalidad de la Cultura en Caimanera.
 
 ## Objeto 3: Fotografías de las personalidades del municipio.
 
 ![Grilla de fotografias](/museo-web/imagenes/salas/sala3/grilla2.webp)
 
-Fotografías de algunas de las personalidades del municipio como ... .
+Fotografías de algunas de las personalidades de la Cultura en el municipio de Caimanera como Joaquín Toirac Adames, Magdalena Cantillo Frometa y Héctor Manuel Oro Rodríguez.
 
-## Fotografías de ... , Personalidad de la Cultura en Caimanera.
+## Fotografía de Joaquín Toirac Adames, Personalidad de la Cultura en Caimanera.
 
 ![Fotografia de](/museo-web/imagenes/salas/sala3/grilla2-arriba.webp)
 
-Fotografías de  , Personalidad de la Cultura del municipio de Caimanera...
+Joaquín Toirac Adames, historiador de la localidad.
 
-## Fotografías de ... , Personalidad de la Cultura en Caimanera.
+## Fotografía de Magdalena Cantillo Frometa, Personalidad de la Cultura en Caimanera.
 
 ![Fotografia de](/museo-web/imagenes/salas/sala3/grilla2-medio.webp)
 
-Fotografías de  , Personalidad de la Cultura del municipio de Caimanera...
+Magdalena Cantillo Frometa, investigadora histórica y sociocultural.
 
-## Fotografías de ... , Personalidad de la Cultura en Caimanera.
+## Fotografías de Héctor Manuel Oro Rodríguez, Personalidad de la Cultura en Caimanera.
 
 ![Fotografia de](/museo-web/imagenes/salas/sala3/grilla2-abajo.webp)
 
-Fotografías de  , Personalidad de la Cultura del municipio de Caimanera...
+Héctor Manuel Oro Rodríguez, Miembro del movimiento de artistas aficionados.
 
 ## Objeto 4: Muestra de objetos pertenecientes personalidades locales.
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina2.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Muestra de objetos pertenecientes a Joaquín Toirac Adames, Magdalena Cantillo Frometa y Héctor Manuel Oro Rodríguez, Personalidades de la Cultura en Caimanera.
 
-## Muestra de objetos pertenecientes personalidades locales.
+## Muestra de objetos pertenecientes a Magdalena Cantillo Frometa.
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina2-izquierda.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Certificado otorgado el 8 de abril el 2011 a Magdalena Cantillo Frometa(Maday), Personalidad de la Cultura en Caimanera.
 
-## Muestra de objetos pertenecientes personalidades locales.
+## Muestra de objetos pertenecientes a Joaquín Toirac Adames.
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina2-medio.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Camisa perteneciente a Joaquín Toirac Adames(Puchili), Personalidad de la Cultura en Caimanera.
 
-## Muestra de objetos pertenecientes personalidades locales.
+## Muestra de objetos pertenecientes a Héctor Manuel Oro Rodríguez
 
 ![Muestra de objetos](/museo-web/imagenes/salas/sala3/vitrina2-derecha.webp)
 
-Muestra de objetos pertenecientes a ... , Personalidad de la Cultura en Caimanera.
+Reconocimiento otorgado el 20 de octubre de 2001 a Héctor Manuel Oro Rodríguez(Filpo), Personalidad de la Cultura en Caimanera.
