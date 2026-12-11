@@ -2,9 +2,14 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Servicios" description="Visitas dirigidas, talleres educativos y otros servicios del museo.">
+<BaseLayout
+  title="Servicios"
+  description="Visitas dirigidas, talleres educativos y otros servicios del museo."
+>
   <h1>Servicios del Museo</h1>
-  <p>El museo ofrece los siguientes servicios a la comunidad y a los visitantes:</p>
+  <p>
+    El museo ofrece los siguientes servicios a la comunidad y a los visitantes:
+  </p>
 
   <div class="servicios-grid">
     <div class="servicio-card">
@@ -16,6 +21,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <h3>Visita Guiadas o Libres</h3>
       <p>Recorrido guiado por nuestras salas de historia y naturaleza.</p>
       <p class="precio">Precio: 5 CUP por persona</p>
+      <p class="nota-pago">
+        <small>El pago se realiza en taquilla.</small>
+      </p>
     </div>
 
     <div class="servicio-card">
@@ -25,14 +33,15 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         class="servicio-imagen"
       />
       <h3>Talleres Educativos</h3>
-      <p>Actividades para niños y jóvenes orientadas al conocimiento del patrimonio local.</p>
-      <a href="/museo-web/eventos" class="boton-eventos">Ver eventos</a>
+      <p>
+        Actividades para niños y jóvenes orientadas al conocimiento del
+        patrimonio local.
+      </p>
+      <a href="/museo-web/eventos" class="boton-eventos">
+        Ver eventos
+      </a>
     </div>
   </div>
-
-  <p class="nota-pago">
-    <small>El pago se realiza en taquilla.</small>
-  </p>
 </BaseLayout>
 
 <style>

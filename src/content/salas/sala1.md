@@ -11,65 +11,107 @@ Expone el principal recurso natural, la Bahía de doble Bolsa de Guantánamo,
 su flora y fauna, además de las importantes fuentes económicas que de ella derivan, 
 la pesca, la salina y el puerto.
 
-## Objetos destacados
+## Colecciones destacadas
 
-- [Manati](#objeto-12-fotografía-de-manatí)
-- Objeto 2
+- [Colección 2: Crustáceos y moluscos Marinos](#colección-2-crustáceos-y-moluscos-marinos)
+- [Colección 3: Peces Marinos](#colección-3-peces-marinos)
+- [Colección 12:Fotografía de Manatí](#colección-12-fotografía-de-manatí)
 
-## Objeto 1: Diferentes tipos de Corales
+## Colección 1: Corales Marinos
 
 ![Corales](/museo-web/imagenes/salas/sala1/corales.webp)
 
-Especies de corales y conchas recolectados a través de los años en 
-el suelo marino de la Bahía de Guantánamo por pescadores y pobladores de nuestro 
-Municipio Caimanera.
+Colecciones de corales marinos entre los que se distinguen:
+- Porites Porites(Coral de Dedo).
+- Diploria Strigos(Coral Cerebro).
+- Gergonia Flavelus(Abanico de Mar).
 
-## Objeto 2: Especies de crustaceos de nuestra Bahía
 
-![Crustaceos](/museo-web/imagenes/salas/sala1/crustaceos.webp)
+## Colección 2: Crustáceos y Moluscos Marinos
 
-Diversas especies de crustaceos disecados que habitan en las orillas de 
-nuestras playas y en el fondo marino de la Bahia de Guantánamo.
+![Crustaceos y Moluscos](/museo-web/imagenes/salas/sala1/crustaceos.webp)
 
-## Objeto 3: Especies de Peces de nuestra Bahía
+Colecciones de crustáceos y moluscos marinos entre los que se distinguen:
+
+**Crustáceos:**
+- Scyllarus Aretus(Langostino Macho).
+- Capellius Corallius(Cangrejo Moro).
+- Calappa Ocellata(Cangrejo Dormilón).
+- Callinecte sp(Jaiba Marina).
+
+**Moluscos:**
+- Cittarium Pica(Cigua).
+- Cymatium Pileari(Tritón).
+- Cyprae Zebra(Zebrita).
+- Strombus Gigas(Cobo).
+
+## Colección 3: Peces Marinos
 
 ![Peces](/museo-web/imagenes/salas/sala1/peces.webp)
 
-Diversas especies de peses conservados que habitan en nuestra Bahia de Guantánamo.
+Colecciones de peces marinos entre los que se distinguen:
+- Balistes Capriseus(Jonao o Cochinito Gris).
+- Monocanthus Sp(Sabaco o Lija).
+- Diodon Hystrix(Jimenea Puerco Espín).
+- Hippocampus Puntulatus(Caballito de Mar).
 
-## Objeto 4: Especies endémicas de Cuba
+## Colección 4: Especies Endémicas de Cuba
 
-![Fauna cubana](/museo-web/imagenes/salas/sala1/fauna-cubana.webp)
+![Especies ndémicas](/museo-web/imagenes/salas/sala1/fauna-cubana.webp)
 
-Especies endémicas de Cuba disecadas y en peligro de extinción como la Jutía y 
-el Majá de Santamaría.
+Especies endémicas en peligro de extinción entre las que se distinguen:
+- Epierater Angulifer(Majá de Santa María).
+- Capromys Prehensiles(Jutía Andarez).
+- Tito Alba Furca(Lechuza).
 
-## Objeto 5: Aves cubanas
+## Colección 5: Aves Cubanas
 
 ![Aves cubanas](/museo-web/imagenes/salas/sala1/aves.webp)
 
-Aves que surcan nuestro cielo cubano como el emblemático tocororo siendo 
-uno de nuestros atributos nacionales.
+Colecciones de aves entre los que se distinguen:
+- Todus Multicolor(Carta Cuba).
+- Dives Atrovialoceus(Totí o Choncholí).
+- Chlorustilban Ricordii(Zunzun).
+- Numidas Meleagris(Gallina de Guinea).
+- Priotelus Temnurus(Tocororo).
+- Melanerpes Superciliario(Carpintero Jabao).
 
-## Objeto 6: Mariposas de nuestra localidad
+## Colección 6: Mariposas Diurnas
 
-![Mariposas locales](/museo-web/imagenes/salas/sala1/mariposas.webp)
+![Mariposas](/museo-web/imagenes/salas/sala1/mariposas.webp)
 
-Especies de mariposas que se ven por los alrededores de nuestra localidad .
+Colecciones de Mariposas entre los que se distinguen:
+- Battus Polydamas Cubenis.
+- Phoebis Sennae Sennae.
+- Ascla Monuste.
+- Papilo Oxynius.
+- Dryas Iula Cillene.
 
-## Objeto 7: Flora cubana
+## Colección 7: Flora
 
-![Flora cubana](/museo-web/imagenes/salas/sala1/flora-cubana.webp)
+![Flora](/museo-web/imagenes/salas/sala1/flora-cubana.webp)
 
-Especies de platas de nuestra localidad.
+Colecciones de Cactus entre los que se distinguen:
+- Selenicereus Grandiflorus(Reina de la Noche).
+- Cylindropuntia Hystrix(Patana).
+- Melocactus Acunal(Erizo).
+- Pilosocereus Brooksianus(Jéjira).
 
-## Objeto 8: Madera cubana
+## Colección 8: Maderas Preciosas
 
-![Madera cubana](/museo-web/imagenes/salas/sala1/maderas.webp)
+![Maderas preciosas](/museo-web/imagenes/salas/sala1/maderas.webp)
 
-Trozos de maderas de algunas especies de árboles de nuestra localidad.
+Colecciones de maderas preciosas entre los que se distinguen:
+- Acano.
+- Caoba.
+- Pino.
+- Yabá.
+- Agame.
+- Cedro.
+- Mangle Rojo.
+- Majagua.
 
-## Objeto 9: Maqueta local
+## Colección 9: Maqueta local
 
 <div class="galeria-3">
   <img src="/museo-web/imagenes/salas/sala1/maqueta1.webp" alt="Vista derecha" />
@@ -77,24 +119,26 @@ Trozos de maderas de algunas especies de árboles de nuestra localidad.
   <img src="/museo-web/imagenes/salas/sala1/maqueta3.webp" alt="Vista Completa" />
 </div>
 
-Maqueta de nuestra localidad en tiempos de antaño.
+Pasillo que recrea la Cultura Popular Marina del Caimanerense.
 
-## Objeto 10: Instrumentos de Pesca
+## Colección 10: Artes de Pesca
 
 ![Instrumentos de Pesca](/museo-web/imagenes/salas/sala1/pesca.webp)
 
-Instrumentos utilizados por los pescadores locales para llevar a cabo una 
-de las actividades económicas más importante de la localidad como lo es la pesca.
+Colección de artes de pesca entre los que se distinguen:
+- Anzuelos.
+- Agujas de tejer.
+- Naza.
+- Plomada.
 
-## Objeto 11: Maqueta de Barco de Vapor
+## Colección 11: Maqueta de Barco de Vapor
 
 ![Maqueta de Barco](/museo-web/imagenes/salas/sala1/barco.webp)
 
-Maqueta del Barco de Vapor entregado al pueblo de Caimanera de parte 
-del rey Augusto como recompensa por su destacado trabajo.
+Barco obsequiado por Gremio de Portuarios de Manzanillo al de Caimanera.
 
-## Objeto 12: Fotografía de Manatí
+## Colección 12: Fotografía de Manatí
 
 ![Fotografía de manatí](/museo-web/imagenes/salas/sala1/manati.webp)
 
-Fotografia de un ejemplar avistado en los cayos de nuestra Bahía de Guantánamo.
+Fotografia del Manatí. Especie en peligro de extinción.

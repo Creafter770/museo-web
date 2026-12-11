@@ -1,49 +1,55 @@
 ---
 titulo: "Sala de Historia: Huellas"
-descripcion: "Recorre los primeros años del museo."
+descripcion: "Expone la historia de la localidad y su vínculo con la historia nacional."
 imagen_principal: "/museo-web/imagenes/salas/sala2/sala-historia.webp"
 ponentes: ["juan-perez"]
 ---
 
 ## Introducción
 
-Expone a través de objetos museales la interesante historia de Caimanera.
+La Sala "Huellas" te invita a conocer la Historia de la localidad y las colecciones como fiel testigo del tiempo.
 
-## Objetos destacados
+## objetos destacados
 
-- [Uniforme rebelde](#objeto-17-uniforme-de-los-rebeldes)
-- Objeto 2
+- [Colección 17: Uniforme fronterizo](#Colección-17-uniforme-de-los-rebeldes)
+- [Colección 4: Pañuelo](#colección-4-pañuelo)
 
-## Objeto 1: Piedras
+## Colección 1: Arqueología
 
 <div class="galeria-2">
   <img src="/museo-web/imagenes/salas/sala2/piedras.webp" alt="Vista Completa" />
   <img src="/museo-web/imagenes/salas/sala2/piedras-frontal.webp" alt="Vista frontal" />
 </div>
 
-Piedras.
+Colección de Arqueología que evidencia la presencia aborigen en Caimanera.
 
-## Objeto 2: Balas
+## Colección 2: Balas de Cañón
 
-![Balas](/museo-web/imagenes/salas/sala2/balas.webp)
+![Balas de cañon](/museo-web/imagenes/salas/sala2/balas.webp)
 
-Balas.
+Balas de Cañón que evidencia la presencia de ingleses.
 
-## Objeto 3: Objetos Viejos
+## Colección 3: Restos Arqueológicos
 
-![Objetos viejos](/museo-web/imagenes/salas/sala2/objetos-viejos.webp)
+![Restos arqueológicos](/museo-web/imagenes/salas/sala2/objetos-viejos.webp)
 
-Objetos viejos.
+Restos arqueológicos de los Fuertes Españoles.
 
-## Objeto 4: Pañuelo
+## Colección 4: Pañuelo
 
 ![Pañuelo](/museo-web/imagenes/salas/sala2/pañuelo.webp)
 
-pañuelo.
+Bien museable excepcional perteneciente al General del Ejército Mambí Pedro Agustín Pérez bordado por su esposa Juana Pérez.
 
-## Objeto 5: objetos usados
+## Colección 5: Armas Mambisas
 
-![Objetos usados](/museo-web/imagenes/salas/sala2/objetos-usados.webp)
+![Armas Mambisas](/museo-web/imagenes/salas/sala2/armas1.webp)
+
+Armas usadas por el ejército mambí.
+
+## Colección 6: Base Naval
+
+![Base Naval](/museo-web/imagenes/salas/sala2/objetos-usados.webp)
 
 <div class="galeria-3">
   <img src="/museo-web/imagenes/salas/sala2/objetos-usados1.webp" alt="Vista derecha" />
@@ -51,57 +57,61 @@ pañuelo.
   <img src="/museo-web/imagenes/salas/sala2/objetos-usados3.webp" alt="Vista izquierda" />
 </div>
 
-Objetos usados.
+Colección de armas de represión de la policía militar de la Base Naval Norteamericana e insignias entregadas a trabajadores de la misma.
 
-## Objeto 6: Uniforme de los marines yanquis
+## Colección 7: Base Naval, uniforme de los marines
 
 ![Uniforme yanqui](/museo-web/imagenes/salas/sala2/ropa-marinero.webp)
 
-Uniforme.
+Uniforme utilizado por los Marines Yanquis en 1895.
 
-## Objeto 7: Cartel
+## Colección 8: Gigantografía 1
 
 ![Cartel1](/museo-web/imagenes/salas/sala2/cartel1.webp)
 
-Cartel.
+Gigantografía que expone ampliación de la Base Naval y las víctimas civiles ocasionadas dentro de esta.
 
-## Objeto 8: Cartel 2
+## Colección 9: Gigantografía 2
 
 ![Cartel2](/museo-web/imagenes/salas/sala2/cartel2.webp)
 
-Cartel.
+Gigantografía que expone el proceso de poblamiento en Caimanera.
 
-## Objeto 9: Donacion
-
-![Donacion](/museo-web/imagenes/salas/sala2/donacion.webp)
-
-Cartel.
-
-## Objeto 10: Cartel 3
+## Colección 10: Gigantografía 3
 
 ![Cartel3](/museo-web/imagenes/salas/sala2/cartel3.webp)
 
-Cartel.
+Gigantografía que expone los males de la República y las construcciones características de la época.
 
-## Objeto 11: Cartel 4
+## Colección 11: Gigantografía 4
 
 ![Cartel3](/museo-web/imagenes/salas/sala2/cartel4.webp)
 
-Cartel.
+Gigantografía que expone el desarrollo económico y sociocultural alcanzado en Caimanera despues del triunfo de la Revolución.
 
-## Objeto 12: Cañon
+## Colección 12: Fonógrafo
 
-![cañon](/museo-web/imagenes/salas/sala2/cañon.webp)
+![Donacion](/museo-web/imagenes/salas/sala2/donacion.webp)
 
-Cañon.
+Estilo de silla Medallón y Fonógrafo, equipo difusor de música perteneciente a una familia caimanerenses.
 
-## Objeto 13: Movimiento 26 de Julio
+## Colección 13: Extintor
+
+![Extintor](/museo-web/imagenes/salas/sala2/cañon.webp)
+
+Extintor de Incendios antiguo de fabricación usado para apagar los incendios en la década del 50.
+
+## Colección 14: Clandestinidad, Movimiento 26 de Julio
 
 ![M26J](/museo-web/imagenes/salas/sala2/m26.webp)
 
-M-26-J.
+Colección dedicada al M-26-J donde se contempla:
+- Mascarilla de Frank País.
+- Brazaletes del M-26-7.
+- Moograma del M-26-7.
+- Grado de Capitán perteneciente a Orlando Lorenzo Castro(Pineo)
 
-## Objeto 14: Fotografias
+## Colección 15: Fotografias de la liberación de Caimanera
 
 <div class="galeria-4">
   <img src="/museo-web/imagenes/salas/sala2/casa-m26.webp" alt="arriba" />
@@ -110,28 +120,40 @@ M-26-J.
   <img src="/museo-web/imagenes/salas/sala2/salina.webp" alt="mas abajo" />
 </div>
 
-Fotografias.
+Toma definitiva de Caimanera el 19 de Diciembre de 1958 por tropas de la Columna n.20 Gustavo Fraga al mando del capitán Demetrio Monsetni Villa.
 
-## Objeto 15: Periodicos y noticias antigua
+## Colección 16: Evidencias y acontecimientos de la liberación de Caimanera
 
-![Noticias](/museo-web/imagenes/salas/sala2/noticias-antiguas.webp)
+![objetos recuperados](/museo-web/imagenes/salas/sala2/objetos-recuperados.webp)
 
-Noticias.
+Colección que expone:
+- Fotocopia de la carta de Fidel Castro al comandante de la Fragata "Máximo Gómez" para impedir el bombardeo al poblado de Caimanera.
+- Fragmentos de Proyectiles usados en la liberación del poblado el 19 de Diciembre de 1958.
+- Fragmentos del asta de la bandera del cuartel de la guardia rural y la marina, con impactos del combate el 19 de diciembrede 1958.
 
-## Objeto 16: Objetos recuperados
+## Colección 17: Armas usadas por los rebeldes
 
-![Objetos recuperados](/museo-web/imagenes/salas/sala2/objetos-recuperados.webp)
+![Armas rebelde](/museo-web/imagenes/salas/sala2/armas2.webp)
 
-Objetos recuperados.
+Colección que expone algunas de las armas usadas algunas de las figuras más destacadas durante la lucha clandestina entre las que destacan:
+- Pistola utilizada por Luis Lara Espinosa, fundador del M-26-7.
+- Revolver utiizado por Orlando lorenzo Castro(Pineo) durante la lucha insurrecional.
+- Cuchillo utilizado por Dolores Alemán combatiente de la lucha insurrecional.
 
-## Objeto 17: Uniforme de los rebeldes
+## Colección 18: Brigada de la Frontera
 
-![Ropa rebelde](/museo-web/imagenes/salas/sala2/ropa-rebelde.webp)
+![Brigada de la frontera](/museo-web/imagenes/salas/sala2/noticias-antiguas.webp)
 
-Uniforme de los rebeldes.
+Colección que expone fotografías de la brigada de la frontera y el sepelio del mártir fronterizo Ramón López Peña y las palabras en duelo ofrecidas por el Ministro de las Fuerzas Armadas Revolucionarias Raúl Castro Ruz el 24 de  Julio de 1864.
 
-## Objeto 18: Cartel5
+## Colección 19: Gigantografía 5
 
 ![Cartel5](/museo-web/imagenes/salas/sala2/cartel5.webp)
 
-Cartel.
+Gigantografía que muestra la fundación de la brigada de la frontera el 9 de noviembre de 1961.
+
+## Colección 20: Uniforme Fronterizo
+
+![Uniforme fronterizo](/museo-web/imagenes/salas/sala2/ropa-rebelde.webp)
+
+Uniforme de los combatientes de la brigada de la frontera.
